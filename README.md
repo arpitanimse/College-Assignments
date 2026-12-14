@@ -1,2 +1,2 @@
-# College-Assignments
+# College-Assignments Py
 - Assignment-1
